@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# Local credentials / environment
+web/config.local.php
+.env
+*.env
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
