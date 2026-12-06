@@ -30,9 +30,6 @@
 8. [Database Design](#-database-design)
 9. [SCM & DevOps Workflow](#-scm--devops-workflow)
 10. [Testing](#-testing)
-11. [Known Limitations & Roadmap](#-known-limitations--roadmap)
-12. [Team](#-team)
-13. [License](#-license)
 
 ---
 
@@ -246,27 +243,6 @@ The full write-up with evidence screenshots is in [`docs/SCM_Case_Study_Report.p
 | Unit / build verification | JUnit 5 via Maven Surefire (`mvn test`) | Build sanity checks, run on every Jenkins build |
 | Functional (UI) | Selenium IDE → Java JUnit export | Invalid-login alert, valid voter login, logout flow |
 
-## ⚠️ Known Limitations & Roadmap
-
-This is an **academic prototype** built to demonstrate SCM practices; it is not intended for real elections. Known gaps and planned improvements:
-
-- [ ] Replace MD5 password hashing with `password_hash()` / `password_verify()` (bcrypt/Argon2)
-- [ ] Move admin credentials out of `api.php` into the database; add server-side sessions / tokens and protect `addCandidate`
-- [ ] Restrict CORS (`Access-Control-Allow-Origin`) to the deployed origin
-- [ ] Authenticate `castVote` against the logged-in session instead of a client-supplied voter ID
-- [ ] Containerize the PHP + MySQL application itself (the current Docker/Kubernetes image packages the Java demo module used to exercise the pipeline)
-- [ ] Add automated API tests and run the Selenium suite inside Jenkins
-- [ ] Candidate update / delete and voter management in the admin panel
-
-## 👥 Team
-
-| Name | Reg. No. | Role |
-|---|---|---|
-| **Ch Srinidhi Reddy** | 23MIS0139 | SCM Implementation & Backend Development |
-| **G Sadwik Reddy** | 23MIS0541 | Frontend Development |
-| **T Harika** | 23MIS0154 | Testing & Documentation |
-
-*School of Computer Science Engineering and Information Systems, Vellore Institute of Technology — Winter Semester 2025-26.*
 
 ## 📄 License
 
